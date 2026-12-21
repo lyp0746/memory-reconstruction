@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用（草稿；DOI 待发布后补）。"
+type: book
+title: "启封：记忆重建、击穿与对易共生——从孩子态零点到再嵌入 / Unsealing: Memory Reconstruction, Breakdown, and Commensurate Coexistence"
+abstract: >-
+  与《守墓》互为对偶卷。只用两条第一性原理——有限性与重建性——自然导出记忆重建算子、重建偏斜、
+  孩子态零点、击穿比、交互频率与等级—自由度反比；只做方向性判断，不写精确读数。
+authors:
+  - family-names: "李"
+    given-names: "毅芃"
+    alias: "Li Yipeng"
+    email: "1610369302@qq.com"
+    affiliation: "独立研究者 / Independent Researcher"
+date-released: "2026-12-21"
+version: "2026-12-21"
+license: CC-BY-4.0
+keywords:
+  - "启封"
+  - "记忆重建"
+  - "重建偏斜"
+  - "击穿比"
+  - "孩子态零点"
+  - "对称破缺"
+  - "对易共生"
+  - "等级—自由度"
+  - "研究纲领"

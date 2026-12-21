@@ -1,0 +1,71 @@
+<h2 class="chapter">附录 C　协议与稳健性</h2>
+
+<p class="lead">本附录写三件事：阈值怎么声明、换一档之后结论稳不稳、判不出的时候写什么。它是给「拿这本书去对表」的人用的：先照着写一份阈值声明，再换三档试一次，再按判决线的三档出结果。<b>本附录不含任何读数，也不给任何一张表的实测。</b></p>
+
+<h3 id="secC-1">C.1　阈值声明模板</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 C.1　阈值声明模板：每一条阈值都要写全六格</b></caption>
+<thead><tr><th class="l">格</th><th class="l">要写什么</th><th class="l">示例写法（只作格式，不是读数）</th><th class="l">等级</th></tr></thead><tbody>
+<tr><td class="l">一　名称</td><td class="l">这条阈值是什么、在哪个量上</td><td class="l">击穿比 <i>η</i> 的阈值</td><td class="l">—</td></tr>
+<tr><td class="l">二　性质</td><td class="l">约定的，还是从签名读出来的</td><td class="l">约定：<i>ℓ</i>＝<i>R</i> 即缓冲耗尽</td><td class="l">C</td></tr>
+<tr><td class="l">三　来源</td><td class="l">谁定的、写在哪儿</td><td class="l">本书定的；写明「约定，不是测量」</td><td class="l">C</td></tr>
+<tr><td class="l">四　两栏</td><td class="l">用它必须先有哪两栏／哪几期</td><td class="l"><i>ℓ</i> 与 <i>R</i> 同时点</td><td class="l">C</td></tr>
+<tr><td class="l">五　档位</td><td class="l">描述用几档、分类用几档</td><td class="l">描述三档（&lt;1／≈1／&gt;1），分类两档（&lt;1／≥1）</td><td class="l">C</td></tr>
+<tr><td class="l">六　判不出</td><td class="l">两栏取不到时写什么</td><td class="l">写「判不出」，不填默认值</td><td class="l">C</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）；快照 2026-12-20；写法照第 10 章（阈值一为约定）与第 7 章（两种阈值：约定与签名）。本表不含读数；六格缺一格的声明，按不合格处理（见 C.4）。</div>
+
+<h3 id="secC-2">C.2　三处阈值各怎么判</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 C.2　三处阈值：判法、需要的栏、不许怎么写</b></caption>
+<thead><tr><th class="l">量</th><th class="l">判法</th><th class="l">需要</th><th class="l">不许怎么写</th><th class="l">等级</th></tr></thead><tbody>
+<tr><td class="l"><i>η</i>　击穿比</td><td class="l">与一比较：<i>ℓ</i>／<i>R</i> 过没过一</td><td class="l"><i>ℓ</i> 与 <i>R</i> 同一时点</td><td class="l">不许写成实测临界点；不许与学习率那个同名量并读</td><td class="l">C</td></tr>
+<tr><td class="l"><i>f</i><sub>c</sub>　临界的频率</td><td class="l">不用数值判：用三个签名判（方差、自相关、恢复时间）</td><td class="l">两期分布；有序、有扰动</td><td class="l">不许报一个临界频率的数；不许说「越过就回不去」</td><td class="l">C</td></tr>
+<tr><td class="l"><i>χ</i>　偏斜</td><td class="l">用符号判：只取 ＋／0／−，两栏分开</td><td class="l">同一事件的两栏</td><td class="l">不许合成一个「偏斜强度」；不许取数值</td><td class="l">C</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）；快照 2026-12-20；判法照第 6、10、14 章。本表不含读数；三处的共同点是「能用符号与序判的，不用数值判」。</div>
+
+<p>三处判法的共同逻辑写一句：<b>本书只在「有／没有」与「过／没过」这种两档上判，不在「多少」上判。</b>所以本附录的阈值声明里，凡出现一个需要「多少」的格子，那一格按判不出填。</p>
+
+<h3 id="secC-3">C.3　敏感性：换一档试一次</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 C.3　四处可以换档的地方：换什么、换到哪、换了以后看什么</b></caption>
+<thead><tr><th class="l">换什么</th><th class="l">换到哪一档</th><th class="l">换了以后看什么</th><th class="l">不许做什么</th><th class="l">等级</th></tr></thead><tbody>
+<tr><td class="l"><i>η</i> 的档位</td><td class="l">三档 ↔ 两档</td><td class="l">分组的边界变不变；结论的方向翻不翻</td><td class="l">不许把换档后的方向当新结论</td><td class="l">C</td></tr>
+<tr><td class="l">签名</td><td class="l">三个 ↔ 两个</td><td class="l">越线的判法是否还站得住</td><td class="l">不许只留一个最灵的签名</td><td class="l">C</td></tr>
+<tr><td class="l">窗口</td><td class="l">同期 ↔ 两期（再换更长）</td><td class="l">频率与结果的同向是否只在某个窗口出现</td><td class="l">不许把最有利的窗口当默认</td><td class="l">C</td></tr>
+<tr><td class="l">单元的划法</td><td class="l">一个人 ↔ 一个群</td><td class="l">两栏是否还对得上（跨层不比较数值）</td><td class="l">不许把跨层读数并成一行</td><td class="l">C</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）；快照 2026-12-20；换档的边界照第 7 章（不合成）与第 14 章（界线不是一个数）。本表不含读数；换档的目的是看结论稳不稳，不是找一个更合意的结论。</div>
+
+<h3 id="secC-4">C.4　判决线，与「判不出怎么办」</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 C.4　一轮的三种结果与两种不合格</b></caption>
+<thead><tr><th class="l">结果</th><th class="l">什么情形</th><th class="l">怎么写</th><th class="l">不许做什么</th><th class="l">等级</th></tr></thead><tbody>
+<tr><td class="l">成立</td><td class="l">该有的栏齐了；判据与方向相符</td><td class="l">写「本线未被触发」并注依赖</td><td class="l">不许升档到证据以上</td><td class="l">C</td></tr>
+<tr><td class="l">不成立</td><td class="l">该有的栏齐了；看到否证口写的东西</td><td class="l">写「该线触发」，撤那一章／那一读数</td><td class="l">不许改写判据来救句子</td><td class="l">C</td></tr>
+<tr><td class="l">判不出</td><td class="l">该有的栏取不到，或两栏不同点</td><td class="l">写「判不出」，并写缺哪一栏、补它要什么</td><td class="l">不许填默认值</td><td class="l">C</td></tr>
+<tr><td class="l">不合格一　缺栏</td><td class="l">声明六格缺一格，或两栏缺一</td><td class="l">记为本轮不合格，不进结论</td><td class="l">不许拿缺栏的一轮出方向</td><td class="l">C</td></tr>
+<tr><td class="l">不合格二　口径不符</td><td class="l">时点不同、单元不同层、来源不同类</td><td class="l">记为本轮不合格，重取</td><td class="l">不许把两口径的读数并成一行</td><td class="l">C</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）；快照 2026-12-20；三档结果与两类不合格照第 28 章 28.2（三条停止线）。本表不含读数；不合格的轮次不触发结论——这一条写在正文，也是本表的用法。</div>
+
+<p>这张表最要紧的是第三行与第四、五行：<b>判不出是一种结果，不合格是一种状态。</b>前者说的是「这一格现在不能写」，后者说的是「这一轮不算」。把两者混起来，就会把一次不合格的观测写成一个成立的结论，或者把一次「判不出」写成一个不合格。</p>
+
+<h3 id="secC-5">C.5　append-only：登记簿只追加</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 C.5　登记簿的四条规矩</b></caption>
+<thead><tr><th class="l">规矩</th><th class="l">它说什么</th><th class="l">违反会怎样</th><th class="l">怎么查</th><th class="l">等级</th></tr></thead><tbody>
+<tr><td class="l">只追加</td><td class="l">新的一行加在末尾；旧行不改</td><td class="l">旧结论可被事后修饰</td><td class="l">比对文件指纹（哈希式校验）</td><td class="l">C</td></tr>
+<tr><td class="l">编号不回填</td><td class="l">命题级否证口沿用 F1—F7；新增自 F8 起</td><td class="l">编号漂移，引文对不上</td><td class="l">看编号是否连号、是否缺号</td><td class="l">C</td></tr>
+<tr><td class="l">改要留痕</td><td class="l">要改旧行，就在新行里写「原写法／现写法／触发证据」</td><td class="l">改动无法追溯</td><td class="l">看新行有没有三样</td><td class="l">C</td></tr>
+<tr><td class="l">不预填结果</td><td class="l">空表不得先写「成立」或「已撤」</td><td class="l">表成了自证</td><td class="l">看空行有没有结论词</td><td class="l">C</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）；快照 2026-12-20；四条规矩照本系列的 append-only 纪律。本表不含读数；登记簿的表样与空表见附录 D。</div>
+
+<p>四条里最容易被忽略的是第四条（不预填结果）：一张空表若先写了「未触发」，读起来像「已验证」。<b>本书的做法是：空表只写「未采」；「未触发」要等真跑过一轮才能写。</b>这一条与附录 D 的空表是一套。</p>
