@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用（草稿；DOI 待发布后补）。"
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用；版本 DOI 10.5281/zenodo.25490716，概念 DOI 10.5281/zenodo.25490715。"
 type: book
 title: "启封：记忆重建、击穿与对易共生——从孩子态零点到再嵌入 / Unsealing: Memory Reconstruction, Breakdown, and Commensurate Coexistence"
 abstract: >-
@@ -14,6 +14,15 @@ authors:
 date-released: "2026-12-21"
 version: "2026-12-21"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25490716
+url: https://github.com/lyp0746/memory-reconstruction
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25490716"
+    description: "版本 DOI（Version DOI，2026-12-21 首版）"
+  - type: doi
+    value: "10.5281/zenodo.25490715"
+    description: "概念 DOI（Concept DOI）"
 keywords:
   - "启封"
   - "记忆重建"

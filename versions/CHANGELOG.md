@@ -1,3 +1,9 @@
+## 2026-12-21　Zenodo 首版发布
+
+- **Zenodo 首版**：记录 `25490716`，版本 DOI `10.5281/zenodo.25490716`，概念 DOI `10.5281/zenodo.25490715`；上传 15 件（13 件 ASCII 发布资产＋CITATION.cff＋LICENSE）；元数据 RDM（rights cc-by-4.0／keywords 51／languages／resource_type publication-book／publisher／related 13 含 isVersionOf 概念 DOI）。
+- **回填**：`.zenodo.json`（描述与 notes 写入 DOI、related 加 isVersionOf）、`CITATION.cff`（doi／identifiers／url）、`README.md`（状态已发布首版＋DOI）、`RELEASE-NOTES.md`（Zenodo 已发）；`release/` 重建后重传（README／MANIFEST／SHA256SUMS 已含 DOI 版本）；`_zenodo/published_memory-reconstruction-2026-12-21.json` 存档；`_zenodo/registry.json` 的 unpublished 行与 `REGISTRY.md` 补正式记录；AGENTS §1／§10 指针带 DOI。
+- **说明**：Zenodo 的 API 把 subjects 写入 keywords（最多 24 的旧行为已改：直接用 keywords 作 subjects 写入 51 个），record 页显示 license cc-by-4.0、keywords 51、description 含 DOI、stars=0、files 15。
+
 ## 2026-12-21　总装（主会话）
 
 - **front 4 件定稿**：`front_introduction`（导论）、`front_terms`（术语与符号，含跨书接口与撞名说明）、`front_roadmap`（七部分二十八章＋三条路线）、`front_epigraph`（题记）；`front_terms` 表 T.1 快照 2026-12-21。
