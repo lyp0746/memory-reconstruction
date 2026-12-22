@@ -1,3 +1,9 @@
+## 2026-12-23　版式：.eq 换 flex；式 (17.1) 拆两行；封面未动
+
+- **`.eq` 版式**换成 flex（保留 `padding: 0 14mm`）：此前第 17 章式 (17.1) 撑出版心，Chrome 打印整册缩放到 0.961，封面四周露白边。
+- **式 (17.1)** 拆成两块 MathML 两行（仍一号）。
+- **页数**：371/428 → **381/569**（不再整册缩放后按原字号排：印刷版 +10 页，电阅版排版随之变长）。
+
 ## 2026-12-21　Zenodo 首版发布
 
 - **Zenodo 首版**：记录 `25490716`，版本 DOI `10.5281/zenodo.25490716`，概念 DOI `10.5281/zenodo.25490715`；上传 15 件（13 件 ASCII 发布资产＋CITATION.cff＋LICENSE）；元数据 RDM（rights cc-by-4.0／keywords 51／languages／resource_type publication-book／publisher／related 13 含 isVersionOf 概念 DOI）。
